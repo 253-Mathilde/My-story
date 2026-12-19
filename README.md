@@ -4,3 +4,4 @@ This is the repo to the website of my story for the ysws #bestsellr
 Sources:
 https://pastebin.com/qpN7tfym
 https://www.favicon.cc/?action=icon&file_id=1011580
+https://www.favicon.cc/?action=icon&file_id=559
