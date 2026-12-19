@@ -5,3 +5,5 @@ Sources:
 https://pastebin.com/qpN7tfym
 https://www.favicon.cc/?action=icon&file_id=1011580
 https://www.favicon.cc/?action=icon&file_id=559
+https://codepen.io/HighFlyer910/pen/LaXrgV
+https://codepen.io/mikegolus/pen/Jegvym
