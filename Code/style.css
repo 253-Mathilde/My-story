@@ -3,9 +3,10 @@ body
 background-image: url('Resources/background.png');
 background-size: cover;
 background-repeat:no-repeat;
-background-color:red;
+background-color: black;
 overflow: none;
 color:white;
+min-height: 100vh;
 }
 
 html, body {
