@@ -187,7 +187,17 @@ box-shadow: 13px 13px 8px 0px rgba(151, 146, 153,0.6);
 
 
 
+/* Starry Sun - https://www.cursors-4u.com/cursor/starry-sun */
+* {
+  cursor: url('https://cdn.cursors-4u.net/previews/starry-sun-c5238d99-32.webp') 32 32, auto !important;
+}
+/* End www.Cursors-4U.com Code */
 
+
+::selection {
+  background-color: #fde047; 
+  color: #111827;   
+}
 
 
 
