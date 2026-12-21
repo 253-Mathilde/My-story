@@ -7,3 +7,5 @@ https://www.favicon.cc/?action=icon&file_id=1011580
 https://www.favicon.cc/?action=icon&file_id=559
 https://codepen.io/HighFlyer910/pen/LaXrgV
 https://codepen.io/mikegolus/pen/Jegvym
+https://www.1001freefonts.com/masters.font
+https://www.1001freefonts.com/technomage.font

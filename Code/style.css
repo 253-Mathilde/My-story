@@ -7,6 +7,9 @@ background-color: black;
 overflow: none;
 color:white;
 min-height: 100vh;
+min-width: 100vw;
+
+
 }
 
 html, body {
@@ -188,8 +191,8 @@ box-shadow: 13px 13px 8px 0px rgba(151, 146, 153,0.6);
 
 
 /* Starry Sun - https://www.cursors-4u.com/cursor/starry-sun */
-* {
-  cursor: url('https://cdn.cursors-4u.net/previews/starry-sun-c5238d99-32.webp') 32 32, auto !important;
+html, body, * {
+  cursor: url('https://cdn.cursors-4u.net/previews/starry-sun-c5238d99-32.webp') 16 16, auto !important;
 }
 /* End www.Cursors-4U.com Code */
 
@@ -199,6 +202,24 @@ box-shadow: 13px 13px 8px 0px rgba(151, 146, 153,0.6);
   color: #111827;   
 }
 
+
+@font-face {
+ font-family: 'BIG'; 
+ src: url('Resources/TT\ Masters\ DEMO\ Black.otf') format('opentype');
+}
+
+
+
+@font-face {
+ font-family: 'SMALL'; 
+ src: url('Resources/technomage.TTF') format('opentype');
+}
+
+
+
+#heading:hover {
+    text-decoration: underline wavy;
+}
 
 
 
