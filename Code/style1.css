@@ -1,0 +1,34 @@
+body
+{
+background-image: url('Resources/background.png');
+background-size: cover;
+background-repeat:no-repeat;
+background-color: black;
+overflow: none;
+color:white;
+min-height: 100vh;
+min-width: 100vw;
+pointer-events:none;
+}
+::-webkit-scrollbar,
+ ::-webkit-scrollbar {
+  display: none;
+}
+
+body {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Starry Sun - https://www.cursors-4u.com/cursor/starry-sun */
+html, body, * {
+  cursor: url('https://cdn.cursors-4u.net/previews/starry-sun-c5238d99-32.webp') 16 16, auto !important;
+}
+/* End www.Cursors-4U.com Code */
+
+
+::selection {
+  background-color: #fde047; 
+  color: #111827;   
+}
+
