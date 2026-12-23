@@ -9,3 +9,5 @@ https://codepen.io/HighFlyer910/pen/LaXrgV
 https://codepen.io/mikegolus/pen/Jegvym
 https://www.1001freefonts.com/masters.font
 https://www.1001freefonts.com/technomage.font
+https://codepen.io/teerapuch/pen/vLJXeR
+https://developer.mozilla.org/de/docs/Web/CSS/Reference/Selectors/:has
