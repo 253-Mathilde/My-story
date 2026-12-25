@@ -81,3 +81,11 @@ html, body, * {
   width: 24%;
   height: 50%;
 }
+
+
+
+iframe::-webkit-scrollbar,
+ iframe::-webkit-scrollbar {
+  display: none;
+}
+
