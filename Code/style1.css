@@ -80,6 +80,7 @@ html, body, * {
 #player:has(#music:hover) {
   width: 24%;
   height: 50%;
+  z-index:999999;
 }
 
 
@@ -89,3 +90,17 @@ iframe::-webkit-scrollbar,
   display: none;
 }
 
+#Home{
+  pointer-events:none;
+  position:fixed;
+  top:20px;
+  width:5%;
+  height:9.5%;
+  z-index:99999;
+  left:82%;
+}
+
+#Homelink{
+  pointer-events:all;
+ 
+}
