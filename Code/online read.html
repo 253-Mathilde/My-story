@@ -9,14 +9,19 @@
 </head>
 <body onload="setInterval(step,100)">
 <img src="Resources/ereader.png" style="height:50%; width:30%; position:relative; margin-top:25%; left:50%; transform:translate(-50%, -50%); pointer-events:none;">
-<iframe src="Resources/Book.txt" style="color-scheme: light; color:white;position:absolute; background-color:pink; border:none; pointer-events:all; height:68.5%; margin-top:6%; margin-left:7%; width:26%; border-radius:16px;"></iframe>
+<iframe src="Resources/Book.txt" style="color-scheme: dark; color:white;position:absolute; background:radial-gradient(circle,rgba(9, 3, 43, 1) 59%, rgba(0, 0, 0, 1) 100%);; border:none; pointer-events:all; height:68.5%; margin-top:6%; margin-left:7%; width:26%; border-radius:16px;"></iframe>
 
+
+<div id="menu">
 <div id="player">
-<img src="Resources/CD.png" id="CD">
+<img src="Resources/CD.png" id="CD" title="Switch the current song or pause/play the music">
 <iframe id="music" width="10%" height="450" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/soundcloud%253Aplaylists%253A2349799125&color=%230066cc&auto_play=true&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true"></iframe><div style="position: absolute; top:460px; left:180px;height: 100%;font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/anonym-666372570" title="anonym" target="_blank" style="color: #cccccc; text-decoration: none;">anonym</a> · <a href="https://soundcloud.com/anonym-666372570/sets/daughter-of-a-black-hole" title="Daughter of a black hole" target="_blank" style="color: #cccccc; text-decoration: none;">Daughter of a black hole</a></div>
 </div>
+<a href="https://253-mathilde.github.io/My-story/" title="Get back to the Homescreen" id="Homelink"><img src="Resources/treehomebutton1-ezgif.com-remove-background.gif" id="Home"></a>
+</div>
 
-<a href="https://253-mathilde.github.io/My-story/" title="Get back to the Homescreen" id="Homelink"><img src="Resources/tree home button (1).gif" id="Home"></a>
+
+
 
 <script src="script.js"></script>
 </body>
