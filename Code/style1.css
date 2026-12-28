@@ -130,5 +130,14 @@ iframe::-webkit-scrollbar,
   position:fixed;
   margin-top:0;
   left:82.5%;
+  pointer-events:none;
+}
+
+#linkgame{
+  height:9.5%;
+  width: 5%;
+  position:fixed;
+  margin-top:0;
+  left:82.5%;
   pointer-events:all;
 }
