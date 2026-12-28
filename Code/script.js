@@ -26,10 +26,12 @@ if (url.includes("indexg2")){
   });
 }
 
-const video= document.getElementById('introduction');
-video?.addEventListener("ended", () => {
-   window.location.replace("indexg3.html")
+const video = document.getElementById('introduction');
+if (video) {
+  video.addEventListener("ended", () => {
+    window.location.replace("indexg3.html");
   });
+}
 
 
 if (url.includes("indexg3")){
