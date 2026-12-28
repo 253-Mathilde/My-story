@@ -12,8 +12,21 @@ if (url.includes("online%20read")) {
 
 
 if (url.includes("indexg1")){
-  document.addEventListener('click', () => {
-  document.getElementById('sound').play();
+  document.addEventListener('click', () => { 
   document.getElementById('warning').style.display = "none"; 
+  document.getElementById('sound').play();
+ 
   });
 }
+
+if (url.includes("indexg2")){
+  document.addEventListener('click', () => { 
+  document.getElementById('warning').style.display = "none"; 
+  document.getElementById('introduction').play();
+  });
+}
+
+const video= document.getElementById('introduction');
+video.addEventListener("ended", () => {
+   window.location.replace("indexg3.html")
+  });
