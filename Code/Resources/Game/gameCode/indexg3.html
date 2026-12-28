@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Online Reader: Daughter of a black hole</title>
+<link rel="icon" href="../../favicon (1).ico" type="image/x-icon">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{
+    background-image:url('../gameGraphics/in\ teh\ balck\ hole\ background.png');
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin: 0;
+    min-height: 100vh;
+    overflow: none;
+}
+::-webkit-scrollbar,
+ ::-webkit-scrollbar {
+  display: none;
+}
+
+body {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+#answer{
+  color:black;
+  text-decoration: none; 
+  position:relative;
+  height:7.5vh;
+  width:20vw;
+  background-color:lightslategray;
+  display: inline-block;
+  font-family: "Permanent Marker", cursive;
+  font-weight: 400;
+  font-style: normal;
+  border-radius:20px;
+  text-align:center;
+  padding-top:0%;
+  margin-top:35%;
+  font-size:1rem;
+}
+
+.YES{
+  left:40%; 
+}
+
+.NO{
+ left:20%;}
+ 
+#answer:hover{
+  color: greenyellow;
+  box-shadow: 0 0 4rem greenyellow;
+}
+
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap" rel="stylesheet">
+</head>
+<body onload="setInterval(step,100)">
+ <div id="warning" style="z-index:20000;display:block; background-color:black; color:greenyellow; width:100vw; height:100vh; overflow:none; margin:0; padding:0; position: fixed; top:0; left:0;">
+    <p style="text-align:center; top:40%; position:fixed; left:50%; transform: translate(-50%, -50%); font-size:40px;">
+   <em>You’ve already taken a look at your black hole and surprise: it’s black in the corner on the left, and it’s black in the corner on the right.<br>
+       It’s black everywhere.<br>
+       Two weeks ago, you found a friend.<br>
+       A pen that talks.<br>
+       It offers to help you. <br>
+       That would kill the pen. <br>
+       Who want's to be killed?<br>
+       Is that a trap? <br>
+       But should you trust something that you cannot see? <br>
+       Whether it’s actually real and not just a hallucination is another question entirely…
+   </em></p>
+ </div>   
+
+<a href="../gameCode/indexg4.html"id="answer" class="NO"><p> It became such a good friend over the last 2 weeks, don't kill it.</p></a>
+
+<a href="../gameCode/indexg2.html"id="answer" class="YES"><p > Sacrifices sometimes have to be made, kill it.</p></a>
+<script src="../../../script.js"></script>
+</html>

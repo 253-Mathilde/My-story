@@ -27,6 +27,19 @@ if (url.includes("indexg2")){
 }
 
 const video= document.getElementById('introduction');
-video.addEventListener("ended", () => {
+video?.addEventListener("ended", () => {
    window.location.replace("indexg3.html")
   });
+
+
+if (url.includes("indexg3")){
+document.addEventListener('click', () => { 
+document.getElementById('warning').style.display = "none"; 
+});
+}
+
+if (url.includes("indexg4")){
+document.addEventListener('click', () => { 
+ window.location.replace("https://253-mathilde.github.io/My-story/online%20read")
+});
+}
