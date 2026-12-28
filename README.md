@@ -16,3 +16,4 @@ https://stackoverflow.com/questions/2280645/how-to-style-the-scrollbar-of-on-ifr
 https://cssgradient.io/
 https://circlecropimage.com/de/ss
 https://www.photoroom.com/
+ Sound begiining in the game: Sound Effect by <a href="https://pixabay.com/users/soundreality-31074404/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=129242">Jurij</a> from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=129242">Pixabay</a>

@@ -8,3 +8,12 @@ const url = window.location.href;
 if (url.includes("online%20read")) {
   alert("Please read the caption at the bottom of the page carefully. By using this site you agree to everything in the caption. Do not skip the note in the book before reading.");
 }
+
+
+
+if (url.includes("indexg1")){
+  document.addEventListener('click', () => {
+  document.getElementById('sound').play();
+  document.getElementById('warning').style.display = "none"; 
+  });
+}

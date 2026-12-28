@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Online Reader: Daughter of a black hole</title>
+<link rel="icon" href="../../favicon (1).ico" type="image/x-icon">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{
+    background-image:url('../gameGraphics/Background for the game start.png');
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin: 0;
+    min-height: 100vh;
+    overflow: none;
+}
+::-webkit-scrollbar,
+ ::-webkit-scrollbar {
+  display: none;
+}
+
+body {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+</style>
+</head>
+<body onload="setInterval(step,100)">
+ <div id="warning" style="display:block; background-color:black; color:greenyellow; width:100vw; height:100vh; overflow:none; margin:0; padding:0; position: fixed; top:0; left:0;">
+    <p style="text-align:center; top:40%; position:fixed; left:50%; transform: translate(-50%, -50%); font-size:40px;">
+   <em> You are about to enter the black hole. <br>
+        If you want to leave you have to options:<br>
+        Click on the LEAVE button at the start or die in the game. <br>
+        There are NO other options. You decide yourself if you enter but your decision has consequences.<br>
+        It is time to make a decision. Click anywhere to start.
+   </em></p>
+ </div>   
+<audio loop id="sound">
+  <source src="../gameGraphics/soundreality-wrong-place-129242.mp3" type="audio/mpeg" />
+</audio>
+
+<a href="../../../online read.html"><p>Get me out of here, I want to LEAVE!</p></a>
+<a href="../gameCode/indexg2.html"><p id="answer">I am ready, get me in there!</p></a>
+<script src="../../../script.js"></script>
+</html>
