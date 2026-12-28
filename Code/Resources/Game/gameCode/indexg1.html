@@ -25,10 +25,43 @@ body {
   scrollbar-width: none;
 }
 
+#answer{
+  color:black;
+  text-decoration: none; 
+  position:relative;
+  height:7.5vh;
+  width:20vw;
+  background-color:lightslategray;
+  display: inline-block;
+  font-family: "Permanent Marker", cursive;
+  font-weight: 400;
+  font-style: normal;
+  border-radius:20px;
+  text-align:center;
+  padding-top:0%;
+  margin-top:35%;
+  font-size:1.25rem;
+}
+
+.YES{
+  left:40%; 
+}
+
+.NO{
+ left:20%;}
+ 
+#answer:hover{
+  color: greenyellow;
+  box-shadow: 0 0 4rem greenyellow;
+}
+
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap" rel="stylesheet">
 </head>
 <body onload="setInterval(step,100)">
- <div id="warning" style="display:block; background-color:black; color:greenyellow; width:100vw; height:100vh; overflow:none; margin:0; padding:0; position: fixed; top:0; left:0;">
+ <div id="warning" style="z-index:20000;display:block; background-color:black; color:greenyellow; width:100vw; height:100vh; overflow:none; margin:0; padding:0; position: fixed; top:0; left:0;">
     <p style="text-align:center; top:40%; position:fixed; left:50%; transform: translate(-50%, -50%); font-size:40px;">
    <em> You are about to enter the black hole. <br>
         If you want to leave you have to options:<br>
@@ -41,7 +74,8 @@ body {
   <source src="../gameGraphics/soundreality-wrong-place-129242.mp3" type="audio/mpeg" />
 </audio>
 
-<a href="../../../online read.html"><p>Get me out of here, I want to LEAVE!</p></a>
-<a href="../gameCode/indexg2.html"><p id="answer">I am ready, get me in there!</p></a>
+<a href="../../../online read.html"id="answer" class="NO"><p>Get me out of here, I want to LEAVE!</p></a>
+
+<a href="../gameCode/indexg2.html"id="answer" class="YES"><p >I am ready, get me in there!</p></a>
 <script src="../../../script.js"></script>
 </html>

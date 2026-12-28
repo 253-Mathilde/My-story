@@ -17,3 +17,9 @@ https://cssgradient.io/
 https://circlecropimage.com/de/ss
 https://www.photoroom.com/
  Sound begiining in the game: Sound Effect by <a href="https://pixabay.com/users/soundreality-31074404/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=129242">Jurij</a> from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=129242">Pixabay</a>
+
+
+ vd game introduction:Sound Effect by <a href="https://pixabay.com/users/soundreality-31074404/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=645942">Jurij</a> from <a href="https://pixabay.com/sound-effects//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=645942">Pixabay</a>
+
+ wormhole aniamtion frist vd game: https://tenor.com/de/view/warp-space-art-aesthetic-gif-17280321
+ https://superdevresources.com/css-button-glow-effect/
