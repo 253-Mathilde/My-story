@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Online Reader: Daughter of a black hole</title>
+<link rel="icon" href="../../favicon (1).ico" type="image/x-icon">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{
+    background-image:url('../gameGraphics/lay\ in\ the\ meadow\ game.png');
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin: 0;
+    min-height: 100vh;
+    overflow: none;
+}
+::-webkit-scrollbar,
+ ::-webkit-scrollbar {
+  display: none;
+}
+
+body {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+#answer{
+  color:black;
+  text-decoration: none; 
+  position:relative;
+  height:7.5vh;
+  width:20vw;
+  background-color:lightslategray;
+  display: inline-block;
+  font-family: "Permanent Marker", cursive;
+  font-weight: 400;
+  font-style: normal;
+  border-radius:20px;
+  text-align:center;
+  padding-top:0%;
+  margin-top:40%;
+  font-size:1rem;
+}
+
+.YES{
+  left:40%; 
+}
+
+.NO{
+ left:20%;}
+ 
+#answer:hover{
+  color: greenyellow;
+  box-shadow: 0 0 4rem greenyellow;
+}
+
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap" rel="stylesheet">
+</head>
+<body onload="setInterval(step,100)">
+ <div id="warning" style="z-index:20000;display:block; background-color:black; color:greenyellow; width:100vw; height:100vh; overflow:none; margin:0; padding:0; position: fixed; top:0; left:0;">
+    <p style="text-align:center; top:40%; position:fixed; left:50%; transform: translate(-50%, -50%); font-size:40px;">
+   <em>While you sit and cry on the floor of your black hole you see something through your watery eyes.<br>
+       The line of the pen looks thick.<br>
+       It looks like a rope.<br>
+       You grab it and start climbing on it.<br>
+       It takes a lot of tries but then you can see a light. <br>
+       You gather your last strand of power and pull yourself up. <br>
+       You feel grass as you fall into a meadow.<br>
+       Is now the time to give up? <br>
+       The death of the pen finally has a reason. <br>
+       And you wouldn't die in your black hole........
+   </em></p>
+ </div>   
+
+<a href="../gameCode/indexg4.html"id="answer" class="NO"><p> I want to fall asleep peacefully in the meadow. It is time to say goodbye.</p></a>
+
+<a href="../gameCode/indexg7.html"id="answer" class="YES"><p> I won't die here. But I will lay here a little more.</p></a>
+<script src="../../../script.js"></script>
+</html>

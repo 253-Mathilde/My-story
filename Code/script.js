@@ -45,3 +45,35 @@ document.addEventListener('click', () => {
  window.location.replace("https://253-mathilde.github.io/My-story/online%20read")
 });
 }
+
+
+if (url.includes("indexg5")){
+document.addEventListener('click', () => { 
+document.getElementById('warning').style.display = "none"; 
+});
+}
+
+if (url.includes("indexg6")){
+document.addEventListener('click', () => { 
+document.getElementById('warning').style.display = "none"; 
+});
+}
+
+if (url.includes("indexg7")){
+document.addEventListener('click', () => { 
+document.getElementById('warning').style.display = "none"; 
+});
+}
+
+if (url.includes("indexg8")){
+document.addEventListener('click', () => { 
+ window.location.replace("https://253-mathilde.github.io/My-story/online%20read")
+});
+}
+
+if (url.includes("indexg9")){
+document.addEventListener('click', () => { 
+ window.location.replace("https://253-mathilde.github.io/My-story/online%20read")
+});
+}
+

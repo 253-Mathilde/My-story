@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Online Reader: Daughter of a black hole</title>
+<link rel="icon" href="../../favicon (1).ico" type="image/x-icon">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{
+    background-image:url('../gameGraphics/Grief\ game\ illustration.png');
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin: 0;
+    min-height: 100vh;
+    overflow: none;
+}
+::-webkit-scrollbar,
+ ::-webkit-scrollbar {
+  display: none;
+}
+
+body {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+#answer{
+  color:black;
+  text-decoration: none; 
+  position:relative;
+  height:7.5vh;
+  width:20vw;
+  background-color:lightslategray;
+  display: inline-block;
+  font-family: "Permanent Marker", cursive;
+  font-weight: 400;
+  font-style: normal;
+  border-radius:20px;
+  text-align:center;
+  padding-top:0%;
+  margin-top:40%;
+  font-size:1rem;
+}
+
+.YES{
+  left:40%; 
+}
+
+.NO{
+ left:20%;}
+ 
+#answer:hover{
+  color: greenyellow;
+  box-shadow: 0 0 4rem greenyellow;
+}
+
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap" rel="stylesheet">
+</head>
+<body onload="setInterval(step,100)">
+ <div id="warning" style="z-index:20000;display:block; background-color:black; color:greenyellow; width:100vw; height:100vh; overflow:none; margin:0; padding:0; position: fixed; top:0; left:0;">
+    <p style="text-align:center; top:40%; position:fixed; left:50%; transform: translate(-50%, -50%); font-size:40px;">
+   <em>The pen kept asking you to use him and you finally gave in.<br>
+       You drew a line on the walls of the black hole.<br>
+       That alone was a fight because these walls aren't walls.<br>
+       They are nothing just like fog.<br>
+       You still don't know how you did it but what matters truly is the fact THAT you did it. <br>
+       Now your only friend is dead. <br>
+       And you have a white line at the wall of your black hole -that hasn't even walls.<br>
+       Was it truly worth that? <br>
+       There is no giving up, everything must come to an end. <br>
+       Maybe that is yours............
+   </em></p>
+ </div>   
+
+<a href="../gameCode/indexg4.html"id="answer" class="NO"><p> What is a live without friends? When I just stay here and die, I'll see him again soon.</p></a>
+
+<a href="../gameCode/indexg6.html"id="answer" class="YES"><p> His death must not have been in vain. It is too soon to give up.</p></a>
+<script src="../../../script.js"></script>
+</html>
