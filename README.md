@@ -10,6 +10,24 @@ It tells us about her journey and her life in one and also her fear.<br>
 <br>
 <br>
 <br>
+The site in photos:<br>
+
+
+| Homescreen| Buttons at Homescreen | Live reading site | Game |
+| :---: | :---: | :---: | :---: |
+| <img src="Code/Resources/Screenshot%202026-12-30%20192544.png" width="400"> | <img src="Code/Resources/Screenshot%202026-12-30%20192557.png" width="400"> | <img src="Code/Resources/Screenshot%202026-12-30%20192611.png" width="400"> | <img src="Code/Resources/Screenshot%202026-12-30%20192627.png" width="400"> |
+
+<br>
+<br>
+<br>
+How to use:<br>
+Everything is super simple and all you need is some time to explore.<br>
+Things that aren't clear at first sight have a titel (so just hover over them and there will be an explanation).<br>
+For the rest you just need to click at stuff and have fun :).
+<br>
+<br>
+<br>
+<details> <summary> Functions the site has </summary> 
 <img src="Code\Resources\50.png">
 This site can do way more than just showing the content of my story!<br>
 You can <br>
@@ -22,10 +40,9 @@ Together with all these features come some pretty cool side features like<br>
 ...hover animations<br>
 ...3D book that turns on a hover at the homescreen<br>
 ...music player (shows playlist on an hover) at the online reading screen<br>
-...moving title<br>
+...moving title<br></details>
 <br>
-<br>
-<br>
+
 <details><summary> The graphics/illustration of the book </summary> 
 <img src="Code\Resources\49.png">
 <br>
