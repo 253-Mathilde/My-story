@@ -76,4 +76,3 @@ document.addEventListener('click', () => {
  window.location.replace("https://253-mathilde.github.io/My-story/online%20read")
 });
 }
-
