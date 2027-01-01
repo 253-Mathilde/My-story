@@ -80,6 +80,13 @@ That is why I recommend to read the story first and then play the game.<br>
  vd game introduction (where you get "catched" into the black hole):Sound Effect by <a href="https://pixabay.com/users/soundreality-31074404/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=645942">Jurij</a> from <a href="https://pixabay.com/sound-effects//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=645942">Pixabay</a><br>
 <a href=" https://tenor.com/de/view/warp-space-art-aesthetic-gif-17280321"> wormhole animation in the vd at the beginning of the game (where you get "catched" into the black hole)</a><br>
 <a href="https://superdevresources.com/css-button-glow-effect/">Learning resource </a> <br>
+SITES I USED FOR EDITING MY BOOK (CONVERTING IT INTO FIXED EOUB+ADD COVER):
+https://www.onlineconverter.com/change-epub-cover
+https://tools.pdf24.org/de/pdf-in-epub#s=1798812664680
+Libre office Writer
+Calibre
+
+
 </details>
 <br>
 <br>
