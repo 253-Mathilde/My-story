@@ -89,13 +89,16 @@ SITES I USED FOR EDITING MY BOOK (CONVERTING IT INTO FIXED EPUB + ADD COVER): <b
 <br>
 <br>
 <br>
-<img src="https://i.imgur.com/iD2zzHR.gif"> Woah, hey there! Thanks for reading and I apologize for spelling and grammar mistakes. This just shows that everything was human-made. Do not forget to leave a star.
+<p>
+<img src="https://i.imgur.com/iD2zzHR.gif"> Woah, hey there!</p> Thanks for reading and I apologize for spelling and grammar mistakes. This just shows that everything was human-made. Do not forget to leave a star.
 So, so, so grateful for your interest in this project.<br>
 All other assets were made by ME. <br>
 They took a lot of work, and they were hand-drawn.<br>
 Using them is okay, not crediting me is NOT! <br>
 Please credit me if you use this repo or only some of my graphics in your project! <br>
+
+<p>
 <img src="https://i.imgur.com/GFhvPfc.gif">@253-Mathilde <img src="https://i.imgur.com/j8KifXe.gif">
-<br>
+</p>
 <br>
 <img src="https://i.imgur.com/t4nvAzF.gif"> The live reading site uses a music player from SoundCloud. By using the site, you agree to their terms. That only applies to that one page; all other pages work without it. None of the songs in the playlist are mine- all credit goes to the artists!
