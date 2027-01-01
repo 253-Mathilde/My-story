@@ -1,7 +1,4 @@
 <img src="Code\Resources\46.png">
-<br>
-<br>
-<br>
 This is the repo for the website of my story for the ysws #bestsellr (made for the beta of the ysws).<br>
 This site's main task is to display the content of my story (it also has some extra features, those are explained below).<br>
 It is currently NOT RESPONSIVE. A responsive version may come later.<br>
@@ -9,15 +6,12 @@ The story talks about a theory that everybody has a black hole inside of them.<b
 Normally that would be the case, but the main character of the story is the <em> Daughter</em> of one.<br>
 It tells us about her journey, her life inside one and also her fears.<br>
 <br>
-<br>
-<br>
 The site in photos:<br>
 
 
 | Homescreen| Buttons on Homescreen | Live reading site | Game |
 | :---: | :---: | :---: | :---: |
 | <img src="Code/Resources/Screenshot%202026-12-30%20192544.png" width="400"> | <img src="Code/Resources/Screenshot%202026-12-30%20192557.png" width="400"> | <img src="Code/Resources/Screenshot%202026-12-30%20192611.png" width="400"> | <img src="Code/Resources/Screenshot%202026-12-30%20192627.png" width="400"> |
-
 <br>
 How to use: <br>
 Everything is super simple and all you need is some time to explore.<br>
@@ -26,7 +20,7 @@ For the rest you just need to click on stuff and have fun :).
 <br>
 <br>
 <br>
-<details> <summary> Functions the site has: </summary> 
+<details> <summary> Functions the site has ↴ </summary> 
 <img src="Code\Resources\50.png">
 This site can do way more than just show the content of my story!<br>
 You can <br>
@@ -42,7 +36,7 @@ Together with all these features come some pretty cool side features like<br>
 ...moving title<br></details>
 <br>
 
-<details><summary> The graphics/illustrations of the book </summary> 
+<details><summary> The graphics/illustrations of the book ↴ </summary> 
 <img src="Code\Resources\49.png">
 <br>
 So, first of all: I would not call myself an artist and in my eyes, you can see it in the illustrations. <br>
